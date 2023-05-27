@@ -64,3 +64,4 @@ disp(H50)
 ![rot3](https://github.com/DanaRiva/Actividad-8.2/assets/100874942/ed320009-6f27-471e-a2fb-5c64a86a1fba)
 
 ### Transformación 4
+![rot4](https://github.com/DanaRiva/Actividad-8.2/assets/100874942/f178e47e-0f64-48ac-9230-140ad0b74d90)
